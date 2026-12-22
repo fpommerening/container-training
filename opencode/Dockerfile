@@ -3,7 +3,7 @@
 # OpenCode 2 + .NET SDK + OpenSpec
 # ------------------------------------------------------------
 
-ARG OPENCODE_VERSION=2.3.2
+ARG OPENCODE_VERSION=2.6.7
 
 FROM ghcr.io/anomalyco/opencode:${OPENCODE_VERSION}
 
